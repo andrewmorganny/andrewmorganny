@@ -1,6 +1,17 @@
 ## Hi there 👋
 Welcome to CS315
 
+Selected programming language:
+
+Web development:
+HTML and CSS
+
+Systems and Apps 
+C++
+Rust
+Java
+Rust
+
 <!--
 **andrewmorganny/andrewmorganny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
